@@ -1,0 +1,17 @@
+# Python bytecode & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Runtime SQLite database files (regenerated & seeded automatically on startup)
+*.db
+*.db-shm
+*.db-wal
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

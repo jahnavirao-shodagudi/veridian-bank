@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Veridian Bank — Modern Private-Grade Digital Banking</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div id="toast-container" aria-live="polite"></div>
+
+  <!-- ===================== LANDING PAGE VIEW ===================== -->
+  <div id="landing-view">
+    <header class="landing-nav">
+      <div class="container nav-inner">
+        <a href="#" class="brand">
+          <span class="brand-mark" aria-hidden="true">V</span>
+          <span class="brand-name">Veridian</span>
+        </a>
+        <nav class="nav-links" aria-label="Main Navigation">
+          <a href="#features">Features</a>
+          <a href="#calculator">Yield Calculator</a>
+          <a href="#security">Security</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+        <div class="nav-actions">
+          <button class="btn btn-ghost" id="nav-signin-btn">Sign In</button>
+          <button class="btn btn-secondary" id="nav-demo-btn">Live Demo</button>
+          <button class="btn btn-primary" id="nav-open-btn">Open Account</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <span class="pill-badge">4.65% APY High-Yield Treasury • Zero Monthly Fees</span>
+            <h1>Private-grade banking built for modern liquidity.</h1>
+            <p class="hero-sub">
+              Manage checking, earn 4.65% APY in high-yield vaults, issue virtual Visa cards with instant lock controls, and settle peer-to-peer transfers in real time on an atomic ledger.
+            </p>
+            <div class="hero-ctas">
+              <button class="btn btn-primary btn-lg" id="hero-open-btn">Open Free Account</button>
+              <button class="btn btn-outline btn-lg" id="hero-demo-btn">Try Interactive Demo</button>
+            </div>
+            <p class="hero-note">
+              Includes pre-seeded demo account (<code>demo@veridian.bank</code>) &amp; instant peer recipient (<code>elena@veridian.bank</code>).
+            </p>
+          </div>
+
+          <div class="hero-visual" aria-label="Product Preview">
+            <div class="preview-shell">
+              <div class="preview-top">
+                <div>
+                  <span class="preview-label">Consolidated Liquidity</span>
+                  <div class="preview-balance">$31,270.50</div>
+                </div>
+                <span class="status-chip status-up">+4.65% APY</span>
+              </div>
+
+              <div class="preview-cards">
+                <div class="mini-acct">
+                  <span>Veridian Checking</span>
+                  <strong>$6,420.50</strong>
+                  <small>•••• 4412 • Active</small>
+                </div>
+                <div class="mini-acct mini-acct-accent">
+                  <span>High-Yield Savings</span>
+                  <strong>$24,850.00</strong>
+                  <small>•••• 4413 • 4.65% APY</small>
+                </div>
+              </div>
+
+              <div class="preview-ledger">
+                <div class="preview-ledger-head">
+                  <span>Live Ledger Pulse</span>
+                  <span>Atomic SQLite</span>
+                </div>
+                <div class="ledger-row">
+                  <div class="ledger-dot in"></div>
+                  <div class="ledger-meta">
+                    <strong>Monthly APY Dividend</strong>
+                    <small>Veridian Treasury</small>
+                  </div>
+                  <span class="amt-pos">+$95.80</span>
+                </div>
+                <div class="ledger-row">
+                  <div class="ledger-dot out"></div>
+                  <div class="ledger-meta">
+                    <strong>Cloud Compute Hosting</strong>
+                    <small>CloudHost Services</small>
+                  </div>
+                  <span class="amt-neg">-$49.00</span>
+                </div>
+                <div class="ledger-row">
+                  <div class="ledger-dot in"></div>
+                  <div class="ledger-meta">
+                    <strong>Northstar Labs Payroll</strong>
+                    <small>Direct Deposit</small>
+                  </div>
+                  <span class="amt-pos">+$4,250.00</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="metrics-strip">
+        <div class="container metrics-grid">
+          <div class="metric-item">
+            <strong>4.65% APY</strong>
+            <span>High-Yield Savings &amp; Vaults</span>
+          </div>
+          <div class="metric-item">
+            <strong>&lt; 10ms</strong>
+            <span>Atomic Ledger Settlement</span>
+          </div>
+          <div class="metric-item">
+            <strong>200K Rounds</strong>
+            <span>PBKDF2-SHA256 Key Derivation</span>
+          </div>
+          <div class="metric-item">
+            <strong>$0.00</strong>
+            <span>Monthly Maintenance &amp; P2P Fees</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="features" class="section">
+        <div class="container">
+          <div class="section-head">
+            <span class="eyebrow">Platform Capabilities</span>
+            <h2>Everything your money needs, unified in one workspace.</h2>
+            <p>Purpose-built accounts, cards, and real-time transfers backed by an ACID-compliant SQLite engine.</p>
+          </div>
+          <div class="features-grid">
+            <article class="feature-card">
+              <div class="feature-icon">01</div>
+              <h3>Checking &amp; Goal Vaults</h3>
+              <p>Keep everyday spending separate from dedicated savings goals. Open custom sub-accounts in seconds with unique 10-digit account numbers.</p>
+            </article>
+            <article class="feature-card">
+              <div class="feature-icon">02</div>
+              <h3>4.65% APY High-Yield</h3>
+              <p>Earn more than 10x the national average on every dollar parked in High-Yield Savings and Goal Vaults with zero minimum balance lockups.</p>
+            </article>
+            <article class="feature-card">
+              <div class="feature-icon">03</div>
+              <h3>Instant P2P &amp; Internal Moves</h3>
+              <p>Send funds between your own accounts or pay another Veridian member by email or account number with immediate double-entry ledger updates.</p>
+            </article>
+            <article class="feature-card">
+              <div class="feature-icon">04</div>
+              <h3>Virtual Visa Card Controls</h3>
+              <p>Reveal card credentials on demand, freeze or unfreeze your card in one click, and enforce custom daily spend ceilings.</p>
+            </article>
+            <article class="feature-card">
+              <div class="feature-icon">05</div>
+              <h3>Searchable Audit Ledger</h3>
+              <p>Filter transactions by type, account, merchant, or reference ID, inspect running post-transaction balances, and export full CSV statements.</p>
+            </article>
+            <article class="feature-card">
+              <div class="feature-icon">06</div>
+              <h3>Zero-Overdraft Protection</h3>
+              <p>Database-level balance constraints and serialized immediate transactions guarantee funds can never be double-spent or overdrawn.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="calculator" class="section section-tinted">
+        <div class="container calc-grid">
+          <div class="calc-controls">
+            <span class="eyebrow">Yield Simulator</span>
+            <h2>See how 4.65% APY compounds over time.</h2>
+            <p class="calc-sub">Compare Veridian High-Yield Savings against a typical 0.45% APY legacy bank account.</p>
+
+            <div class="slider-group">
+              <div class="slider-label">
+                <span>Initial Deposit</span>
+                <strong id="calc-initial-val">$15,000</strong>
+              </div>
+              <input type="range" id="calc-initial" min="1000" max="200000" step="1000" value="15000" />
+            </div>
+
+            <div class="slider-group">
+              <div class="slider-label">
+                <span>Monthly Contribution</span>
+                <strong id="calc-monthly-val">$750</strong>
+              </div>
+              <input type="range" id="calc-monthly" min="0" max="5000" step="50" value="750" />
+            </div>
+
+            <div class="slider-group">
+              <div class="slider-label">
+                <span>Time Horizon</span>
+                <strong id="calc-years-val">5 Years</strong>
+              </div>
+              <input type="range" id="calc-years" min="1" max="15" step="1" value="5" />
+            </div>
+          </div>
+
+          <div class="calc-output">
+            <div class="calc-result-card">
+              <span class="calc-tag">Veridian High-Yield (4.65% APY)</span>
+              <div class="calc-big-number" id="calc-veridian-total">$69,512</div>
+              <div class="calc-interest">Total Interest Earned: <strong id="calc-veridian-interest">+$9,512</strong></div>
+              <div class="bar-track">
+                <div class="bar-fill veridian" id="calc-bar-veridian" style="width: 100%"></div>
+              </div>
+            </div>
+
+            <div class="calc-result-card muted">
+              <span class="calc-tag">National Avg Bank (0.45% APY)</span>
+              <div class="calc-mid-number" id="calc-legacy-total">$60,722</div>
+              <div class="calc-interest">Total Interest Earned: <strong id="calc-legacy-interest">+$722</strong></div>
+              <div class="bar-track">
+                <div class="bar-fill legacy" id="calc-bar-legacy" style="width: 82%"></div>
+              </div>
+            </div>
+
+            <div class="calc-advantage">
+              <span>Veridian Advantage</span>
+              <strong id="calc-diff">+$8,790 more earned</strong>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="security" class="section">
+        <div class="container security-grid">
+          <div>
+            <span class="eyebrow">Security Architecture</span>
+            <h2>Built from the ledger up for integrity.</h2>
+            <p class="section-lead">
+              Every transfer, deposit, and card update runs through an explicit server-side validation pipeline and serialized SQLite write transaction.
+            </p>
+            <ul class="security-list">
+              <li><strong>Salted PBKDF2-HMAC-SHA256</strong> — Passwords are derived over 200,000 iterations with per-user 16-byte random salts.</li>
+              <li><strong>Hashed HttpOnly Sessions</strong> — Session tokens are SHA-256 hashed at rest and delivered in HttpOnly SameSite cookies.</li>
+              <li><strong>Integer-Cent Accounting</strong> — All balances and ledger entries are computed in exact integer cents to eliminate rounding drift.</li>
+              <li><strong>Atomic Double-Entry Transfers</strong> — Debit and credit ledger rows commit together inside <code>BEGIN IMMEDIATE</code> locks.</li>
+            </ul>
+          </div>
+          <div class="security-panel">
+            <div class="code-card">
+              <div class="code-card-head">
+                <span class="dot red"></span><span class="dot amber"></span><span class="dot green"></span>
+                <span>veridian-ledger-engine</span>
+              </div>
+              <pre><code>BEGIN IMMEDIATE;
+  -- Verify source ownership &amp; sufficient funds
+  -- Debit source account (balance_cents &gt;= amount)
+  -- Credit recipient account atomically
+  -- Write dual immutable audit rows (VRD-...)
+COMMIT;</code></pre>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="faq" class="section section-tinted">
+        <div class="container faq-wrap">
+          <div class="section-head">
+            <span class="eyebrow">Common Questions</span>
+            <h2>Everything you need to know.</h2>
+          </div>
+          <div class="faq-list">
+            <details open>
+              <summary>How can I explore Veridian Bank right away?</summary>
+              <p>Click <strong>Try Interactive Demo</strong> anywhere on the page to sign in immediately as Alex Mercer (<code>demo@veridian.bank</code>) with pre-populated Checking, High-Yield Savings, Virtual Card, and transaction history—or register your own account with a custom welcome deposit.</p>
+            </details>
+            <details>
+              <summary>Can I test peer-to-peer transfers to another user?</summary>
+              <p>Yes! A second user account, Elena Vance (<code>elena@veridian.bank</code>, account <code>4829209901</code>), is pre-seeded in the backend database. You can also open a second browser profile or register another user and transfer funds instantaneously.</p>
+            </details>
+            <details>
+              <summary>Where is my banking data stored?</summary>
+              <p>All accounts, sessions, cards, and transactions are persisted in a real SQLite database (<code>veridian.db</code>) served by the Veridian Python backend server, so your changes survive page reloads and server restarts.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="landing-footer">
+      <div class="container footer-inner">
+        <div>
+          <div class="brand">
+            <span class="brand-mark" aria-hidden="true">V</span>
+            <span class="brand-name">Veridian Bank</span>
+          </div>
+          <p class="footer-copy">Full-stack digital banking platform with atomic SQLite persistence.</p>
+        </div>
+        <div class="footer-actions">
+          <button class="btn btn-ghost" id="footer-signin-btn">Sign In</button>
+          <button class="btn btn-primary" id="footer-open-btn">Open Account</button>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- ===================== AUTH MODAL ===================== -->
+  <div id="auth-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="auth-modal-title">
+    <div class="modal-card">
+      <button class="modal-close" id="auth-close-btn" aria-label="Close modal">&times;</button>
+      <div class="auth-tabs">
+        <button class="auth-tab active" data-auth-tab="login">Sign In</button>
+        <button class="auth-tab" data-auth-tab="register">Open Account</button>
+      </div>
+
+      <h2 id="auth-modal-title">Welcome back to Veridian</h2>
+      <p id="auth-modal-sub" class="modal-sub">Sign in to manage your accounts, cards, and transfers.</p>
+
+      <div id="auth-error" class="alert-error hidden"></div>
+
+      <form id="login-form" class="auth-form">
+        <label class="field">
+          <span>Email Address</span>
+          <input type="email" id="login-email" required placeholder="you@example.com" autocomplete="email" />
+        </label>
+        <label class="field">
+          <span>Password</span>
+          <input type="password" id="login-password" required placeholder="Enter your password" autocomplete="current-password" />
+        </label>
+        <button type="submit" class="btn btn-primary btn-block">Sign In</button>
+        <div class="divider"><span>or explore instantly</span></div>
+        <button type="button" id="modal-demo-btn" class="btn btn-outline btn-block">
+          One-Click Demo Sign In (Alex Mercer)
+        </button>
+      </form>
+
+      <form id="register-form" class="auth-form hidden">
+        <label class="field">
+          <span>Full Legal Name</span>
+          <input type="text" id="reg-name" required minlength="2" placeholder="Jordan Taylor" autocomplete="name" />
+        </label>
+        <label class="field">
+          <span>Email Address</span>
+          <input type="email" id="reg-email" required placeholder="jordan@example.com" autocomplete="email" />
+        </label>
+        <label class="field">
+          <span>Password (min. 8 characters)</span>
+          <input type="password" id="reg-password" required minlength="8" placeholder="Create a strong password" autocomplete="new-password" />
+        </label>
+        <label class="field">
+          <span>Opening Checking Deposit ($)</span>
+          <input type="number" id="reg-deposit" min="0" max="100000" step="0.01" value="1000.00" />
+        </label>
+        <button type="submit" class="btn btn-primary btn-block">Create Checking &amp; Savings</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ===================== DASHBOARD APP VIEW ===================== -->
+  <div id="dashboard-view" class="hidden">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-top">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true">V</span>
+          <span class="brand-name">Veridian</span>
+        </div>
+        <button class="sidebar-close" id="sidebar-close-btn" aria-label="Close navigation">&times;</button>
+      </div>
+
+      <nav class="side-nav" aria-label="Banking Navigation">
+        <button class="side-link active" data-view="overview">
+          <span class="nav-ico">◈</span> Overview
+        </button>
+        <button class="side-link" data-view="accounts">
+          <span class="nav-ico">◫</span> Accounts &amp; Vaults
+        </button>
+        <button class="side-link" data-view="move">
+          <span class="nav-ico">⇄</span> Move Money
+        </button>
+        <button class="side-link" data-view="transactions">
+          <span class="nav-ico">☰</span> Transactions
+        </button>
+        <button class="side-link" data-view="cards">
+          <span class="nav-ico">▭</span> Virtual Cards
+        </button>
+        <button class="side-link" data-view="security">
+          <span class="nav-ico">⛨</span> Security &amp; Profile
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="user-pill">
+          <div class="avatar" id="user-avatar">AM</div>
+          <div class="user-pill-info">
+            <strong id="sidebar-user-name">Alex Mercer</strong>
+            <small id="sidebar-user-email">demo@veridian.bank</small>
+          </div>
+        </div>
+        <button class="btn btn-ghost btn-sm btn-block" id="logout-btn">Sign Out</button>
+      </div>
+    </aside>
+
+    <div class="dash-main">
+      <header class="dash-topbar">
+        <div class="topbar-left">
+          <button class="menu-toggle" id="menu-toggle-btn" aria-label="Open navigation">☰</button>
+          <div>
+            <h1 id="page-title">Overview</h1>
+            <p id="page-subtitle" class="topbar-sub">Real-time balances and ledger activity</p>
+          </div>
+        </div>
+        <div class="topbar-right">
+          <div class="net-pill">
+            <span>Total Balance</span>
+            <strong id="topbar-total-balance">$0.00</strong>
+          </div>
+          <button class="btn btn-primary btn-sm" id="quick-move-btn">+ Move Money</button>
+        </div>
+      </header>
+
+      <div class="dash-content">
+        <!-- TAB: OVERVIEW -->
+        <section id="tab-overview" class="tab-panel active">
+          <div class="kpi-grid">
+            <div class="kpi-card primary">
+              <span>Total Net Balance</span>
+              <strong id="kpi-total">$0.00</strong>
+              <small id="kpi-acct-count">0 active accounts</small>
+            </div>
+            <div class="kpi-card">
+              <span>Checking Liquidity</span>
+              <strong id="kpi-checking">$0.00</strong>
+              <small>0.25% APY • Instant Spend</small>
+            </div>
+            <div class="kpi-card">
+              <span>High-Yield &amp; Vaults</span>
+              <strong id="kpi-savings">$0.00</strong>
+              <small>4.65% APY • Compounding</small>
+            </div>
+            <div class="kpi-card">
+              <span>Est. Annual Yield</span>
+              <strong id="kpi-yield">$0.00</strong>
+              <small>Projected at current balances</small>
+            </div>
+          </div>
+
+          <div class="overview-grid">
+            <div class="panel">
+              <div class="panel-head">
+                <h2>Cashflow Breakdown</h2>
+                <span class="badge-soft">Live Ledger</span>
+              </div>
+              <div id="cashflow-chart" class="chart-box"></div>
+            </div>
+
+            <div class="panel">
+              <div class="panel-head">
+                <h2>Quick Actions</h2>
+                <span class="badge-soft">Instant</span>
+              </div>
+              <div class="quick-actions-grid">
+                <button class="quick-tile" data-quick-move="deposit">
+                  <strong>+ Deposit</strong>
+                  <small>Add funds via ACH</small>
+                </button>
+                <button class="quick-tile" data-quick-move="transfer">
+                  <strong>⇄ Transfer</strong>
+                  <small>Own accounts or P2P</small>
+                </button>
+                <button class="quick-tile" data-quick-move="withdraw">
+                  <strong>− Withdraw</strong>
+                  <small>Disburse to external</small>
+                </button>
+                <button class="quick-tile" id="quick-card-btn">
+                  <strong>▭ Manage Card</strong>
+                  <small>Freeze or set limits</small>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel">
+            <div class="panel-head">
+              <h2>Recent Transactions</h2>
+              <button class="btn btn-ghost btn-sm" id="view-all-tx-btn">View All Ledger &rarr;</button>
+            </div>
+            <div id="overview-recent-tx" class="tx-list"></div>
+          </div>
+        </section>
+
+        <!-- TAB: ACCOUNTS & VAULTS -->
+        <section id="tab-accounts" class="tab-panel hidden">
+          <div class="accounts-layout">
+            <div id="accounts-grid" class="accounts-cards-grid"></div>
+
+            <div class="panel create-vault-panel">
+              <div class="panel-head">
+                <h2>Open a New Savings Vault or Account</h2>
+                <span class="badge-soft">4.65% APY</span>
+              </div>
+              <p class="muted-text">Create dedicated buckets for taxes, emergency reserves, travel, or operating runway.</p>
+              <form id="create-account-form" class="inline-form">
+                <label class="field">
+                  <span>Account Name</span>
+                  <input type="text" id="new-acct-name" required minlength="2" maxlength="40" placeholder="e.g. Emergency Reserve" />
+                </label>
+                <label class="field">
+                  <span>Account Type</span>
+                  <select id="new-acct-type">
+                    <option value="vault">Goal Vault (4.65% APY)</option>
+                    <option value="savings">High-Yield Savings (4.65% APY)</option>
+                    <option value="checking">Checking Account (0.25% APY)</option>
+                  </select>
+                </label>
+                <button type="submit" class="btn btn-primary">Create Account</button>
+              </form>
+            </div>
+          </div>
+        </section>
+
+        <!-- TAB: MOVE MONEY -->
+        <section id="tab-move" class="tab-panel hidden">
+          <div class="move-layout">
+            <div class="panel">
+              <div class="mode-pills" role="tablist">
+                <button class="mode-pill active" data-move-mode="transfer">Transfer / Send</button>
+                <button class="mode-pill" data-move-mode="deposit">Deposit Funds</button>
+                <button class="mode-pill" data-move-mode="withdraw">Withdraw Funds</button>
+              </div>
+
+              <div id="move-error" class="alert-error hidden"></div>
+
+              <!-- Transfer Form -->
+              <form id="transfer-form" class="action-form">
+                <div class="transfer-scope-toggle">
+                  <button type="button" class="scope-btn active" data-scope="internal">Between My Accounts</button>
+                  <button type="button" class="scope-btn" data-scope="p2p">Send to Someone (P2P)</button>
+                </div>
+
+                <label class="field">
+                  <span>From Account</span>
+                  <select id="tr-from" required></select>
+                </label>
+
+                <label class="field" id="tr-to-internal-wrap">
+                  <span>To My Account</span>
+                  <select id="tr-to-internal"></select>
+                </label>
+
+                <div class="field hidden" id="tr-to-p2p-wrap">
+                  <span>Recipient Email or 10-Digit Account Number</span>
+                  <input type="text" id="tr-recipient" placeholder="elena@veridian.bank or 4829209901" />
+                  <div class="chip-row">
+                    <button type="button" class="helper-chip" id="fill-elena-btn">Use demo recipient: elena@veridian.bank</button>
+                  </div>
+                </div>
+
+                <div class="two-col">
+                  <label class="field">
+                    <span>Amount ($)</span>
+                    <input type="number" id="tr-amount" min="0.01" step="0.01" required placeholder="250.00" />
+                  </label>
+                  <label class="field">
+                    <span>Memo / Description</span>
+                    <input type="text" id="tr-desc" maxlength="120" placeholder="Monthly savings transfer" />
+                  </label>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-lg">Execute Atomic Transfer</button>
+              </form>
+
+              <!-- Deposit Form -->
+              <form id="deposit-form" class="action-form hidden">
+                <label class="field">
+                  <span>Destination Account</span>
+                  <select id="dep-account" required></select>
+                </label>
+                <div class="two-col">
+                  <label class="field">
+                    <span>Deposit Amount ($)</span>
+                    <input type="number" id="dep-amount" min="0.01" max="250000" step="0.01" required placeholder="500.00" />
+                  </label>
+                  <label class="field">
+                    <span>Category</span>
+                    <select id="dep-category">
+                      <option value="Deposit">Direct Deposit</option>
+                      <option value="Payroll">Payroll</option>
+                      <option value="Investment">Investment Distribution</option>
+                      <option value="Refund">Refund</option>
+                    </select>
+                  </label>
+                </div>
+                <label class="field">
+                  <span>Description</span>
+                  <input type="text" id="dep-desc" maxlength="120" placeholder="ACH Direct Deposit" />
+                </label>
+                <button type="submit" class="btn btn-primary btn-lg">Deposit Funds</button>
+              </form>
+
+              <!-- Withdraw Form -->
+              <form id="withdraw-form" class="action-form hidden">
+                <label class="field">
+                  <span>Source Account</span>
+                  <select id="wd-account" required></select>
+                </label>
+                <div class="two-col">
+                  <label class="field">
+                    <span>Withdrawal Amount ($)</span>
+                    <input type="number" id="wd-amount" min="0.01" step="0.01" required placeholder="120.00" />
+                  </label>
+                  <label class="field">
+                    <span>Category</span>
+                    <select id="wd-category">
+                      <option value="Withdrawal">ATM / Cash</option>
+                      <option value="Bills">Bill Payment</option>
+                      <option value="Dining">Dining</option>
+                      <option value="Software">Software</option>
+                    </select>
+                  </label>
+                </div>
+                <label class="field">
+                  <span>Description</span>
+                  <input type="text" id="wd-desc" maxlength="120" placeholder="External disbursement" />
+                </label>
+                <button type="submit" class="btn btn-primary btn-lg">Withdraw Funds</button>
+              </form>
+            </div>
+
+            <div class="panel info-aside">
+              <h3>Clearing &amp; Limits</h3>
+              <ul class="bullet-list">
+                <li><strong>Internal Transfers</strong> settle instantaneously with zero fees.</li>
+                <li><strong>P2P Transfers</strong> credit any Veridian user by email or account number inside a single atomic transaction.</li>
+                <li><strong>Overdraft Guard</strong> blocks any transfer or withdrawal exceeding available balance.</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <!-- TAB: TRANSACTIONS -->
+        <section id="tab-transactions" class="tab-panel hidden">
+          <div class="panel">
+            <div class="ledger-toolbar">
+              <div class="search-wrap">
+                <input type="search" id="tx-search" placeholder="Search description, counterparty, or reference ID..." />
+              </div>
+              <div class="filter-controls">
+                <select id="tx-account-filter">
+                  <option value="all">All Accounts</option>
+                </select>
+                <select id="tx-type-filter">
+                  <option value="all">All Types</option>
+                  <option value="deposit">Deposits</option>
+                  <option value="withdrawal">Withdrawals</option>
+                  <option value="transfer_in">Transfers In</option>
+                  <option value="transfer_out">Transfers Out</option>
+                </select>
+                <button class="btn btn-outline btn-sm" id="export-csv-btn">Export CSV</button>
+              </div>
+            </div>
+
+            <div class="table-wrap">
+              <table class="tx-table">
+                <thead>
+                  <tr>
+                    <th>Date</th>
+                    <th>Reference</th>
+                    <th>Description &amp; Counterparty</th>
+                    <th>Account</th>
+                    <th>Category</th>
+                    <th class="num">Amount</th>
+                    <th class="num">Balance After</th>
+                  </tr>
+                </thead>
+                <tbody id="tx-table-body"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- TAB: VIRTUAL CARDS -->
+        <section id="tab-cards" class="tab-panel hidden">
+          <div id="cards-container" class="cards-grid"></div>
+        </section>
+
+        <!-- TAB: SECURITY & PROFILE -->
+        <section id="tab-security" class="tab-panel hidden">
+          <div class="security-dash-grid">
+            <div class="panel">
+              <h2>Account Holder Profile</h2>
+              <div class="profile-rows">
+                <div class="profile-row"><span>Full Name</span><strong id="prof-name">—</strong></div>
+                <div class="profile-row"><span>Email Address</span><strong id="prof-email">—</strong></div>
+                <div class="profile-row"><span>Member Since</span><strong id="prof-created">—</strong></div>
+                <div class="profile-row"><span>Session Security</span><strong>HttpOnly Cookie + SHA-256 Token</strong></div>
+              </div>
+            </div>
+
+            <div class="panel">
+              <h2>Change Password</h2>
+              <div id="pw-error" class="alert-error hidden"></div>
+              <form id="change-password-form" class="action-form">
+                <label class="field">
+                  <span>Current Password</span>
+                  <input type="password" id="pw-current" required />
+                </label>
+                <label class="field">
+                  <span>New Password (min. 8 characters)</span>
+                  <input type="password" id="pw-next" required minlength="8" />
+                </label>
+                <button type="submit" class="btn btn-primary">Update Password</button>
+              </form>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
